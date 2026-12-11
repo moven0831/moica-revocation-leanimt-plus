@@ -1,8 +1,8 @@
 {
-  "root": "0x80056e3c020555bce0392bd2f6bbfbda59f08477893fd41e8928b42393b590ab",
-  "size": 337390,
-  "leafCount": 337391,
+  "root": "0xd79c55b6c90afc767c789c1956eb6e23f61cb6b0ab7c09e228587d0fe27c5cbc",
+  "size": 337147,
+  "leafCount": 337148,
   "depth": 19,
-  "crlNumber": "2026121023",
-  "timestamp": "2026-12-10T19:12:47Z"
+  "crlNumber": "2026121123",
+  "timestamp": "2026-12-11T20:25:31Z"
 }
